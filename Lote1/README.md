@@ -8,6 +8,8 @@ Instancie un objeto de la clase StringBuilder y con un bucle for each recorri el
 # RemoveElement
 Primero intente solo regresar la cantidad de elementos en el arreglo al eliminar los del numero objetivo, me di cuenta que aunque solo tenia que regresar el entero, leetcode también pedia ordenar el arrego, asi que se me ocurrió iniciar otra variable para recorrer el arreglo, lo combine con un bucle for que veriicaba cuando el bucle encontraba ese valor.
 # Sqrt
-Fue de los mas sensillos, solo tuve que llamar al método sqrt de la clase Math y hacer un casting porque ese método regresa un doublé y tenia que regresar un tipo entero
+Fue de los mas sencillos, solo tuve que llamar al método sqrt de la clase Math y hacer un casting porque ese método regresa un doublé y tenia que regresar un tipo entero
 # TwoSum
 Para este solo tuve que hacer bucle for añadido que recorriera todas las posibles sumas buscando una que resultara en el numero objetivo, si encontraba una, las almacenaba en un nuevo array de 2 enteros y los devolvía.
+# LongestCommonPrefix 
+Para este ejercicio, se me ocurrio comparar los primeros caracteres de cada elemento en el arreglo con el siguente para la primera comparación e ir concatenando en una variable de tipo String cada letra si es que coincidian, si es que no coincidian, rompe el bucle for y continua con la siguente posicion en el arreglo, a partid de la segunda posicion de el arreglo lo compare directamente con la variable que ya tenia en prefijo mas largo entre las 2 cadenas anteriores.
