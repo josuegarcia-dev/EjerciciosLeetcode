@@ -5,3 +5,5 @@ Para este ejercicio solo tuve que recorrer los caracteres que no fueran un 0 hac
 En este caso intente resolverlo recursivamente y aparentemento resulto bien, definí 10 casos base para cada numero entre 0 y 9, despues tome el parametro que me pasaron y lo dividi entre 10, asi tambien lo sume a su modulo, si el modulo era mayor a 9, entonces volvia a llamar al metodo y podria seguir asi hasta que retornara un numero entre 0 y 9.
 # PowerOfTwo
 Aqui solo tuve que comparar cada valor de 2 elevado a la i para una i entre 0 y 31, ya que es lo que decía el ejercicio de leetcode, asi si en algun momento 2 elevado a la i fuera igual a n, regresaba veradero.
+# MissingNumber
+En este caso, organize el arreglo con el metodo estatico sort de la clase Arrays, despues hice un for desde i=0 hasta antes de la longitud del array dado, asi despues solo hice un if donde si el numero final era el que faltaba, regresaba este ultimo, pero si no, como el array estaba organizado, compare el valor de cada posicion en el arreglo con su indice, si eran diferentes, regresaba donde existe ese desajuste.
