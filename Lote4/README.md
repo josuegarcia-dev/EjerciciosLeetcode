@@ -9,3 +9,5 @@ Aqui solo tuve que comparar cada valor de 2 elevado a la i para una i entre 0 y 
 En este caso, organize el arreglo con el metodo estatico sort de la clase Arrays, despues hice un for desde i=0 hasta antes de la longitud del array dado, asi despues solo hice un if donde si el numero final era el que faltaba, regresaba este ultimo, pero si no, como el array estaba organizado, compare el valor de cada posicion en el arreglo con su indice, si eran diferentes, regresaba donde existe ese desajuste.
 # ValidAnagram
 En este caso, inicie comprobando primero si no era anagramas, comparando sus tamaños y devolviendo false si sus tamaños no eran iguales, despues solo hice un ciclo for donde almacenaba en un String cada caracter de s, asi haciendo que si en algun momento no se cumplia que t contiene un caracter de s, regresaba falso. EN el caso de que acabara en bucle y no regresara nada, en automatico regresaba verdadero.
+# FirstBadVersion
+En este caso solo tuve que hacer un ciclo while donde decrementé a n hasta que fuera una buena version, así como fue la ultima version buena, la siguente fue la mala, por lo que solo tuve que regresar el n+1;
