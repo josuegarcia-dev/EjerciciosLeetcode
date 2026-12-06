@@ -1,4 +1,5 @@
 ## Justificación Ejercicios de Leetcode Lote 5
 # FindTheDifference
 Para este ejercicio solo tuve que hacer un ciclo for para verificar si cada letra en la cadena t(la mas grande) estaba en la cadena s, asi si encontraba un caracter que no estaba en ambas cadenas, guardaba ese caracter en un char y lo regresaba.
-
+# LongestPalindrome
+En este caso tuve que hacer 2 metodos, el segundo lo nombre posiblePalindromo, en este, recibe como parametro un String y regresa un booleano, logre hacerlo con la clase StringBuilder, si encontraba 2 indices distintos que al aplicarles charAt regresaran el mismo caracter, remplazaba estos por un espacio, al final solo quedaron en la cadena los que no tenian pareja, si ese numero de sobrantes era 0 o 1, regresaba verdadero, si no falso, en el metodo principal s0lo hice un while donde para que dejara de ejecutarse, tenia que encontrar una cadena con ayuda de un par de ciclos for que al aplicarle el metodo posiblePalindromo devolviera verdadero, al final, regresa la cantidad de la cadena sin las letras sin pareja.
