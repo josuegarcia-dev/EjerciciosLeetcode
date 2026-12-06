@@ -23,7 +23,7 @@ public class LongestPalindrome {
 	        for(int i=0;i<s2.length();i++) {
 	            if(s2.charAt(i)==' ') continue;
 	            for(int j=i+1;j<s2.length();j++) {
-	                if(s2.charAt(i)==s2.charAt(j)) {
+	                if(s2.charAt(i)==s2.charAt(j)&&i!=j) {
 	                    s2.setCharAt(i,' ');
 	                    s2.setCharAt(j,' ');
 	                    break;
