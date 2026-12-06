@@ -7,3 +7,5 @@ En este caso tuve que hacer 2 metodos, el segundo lo nombre posiblePalindromo, e
 Aqui solo tuve, con ayuda de 2 ciclos for, obtener la cantidad de numeros que se repiten, luego cree un arreglo nuevo con la cantidad de elementos del array original menos la del contador, asi luego rellene con la ayuda de un booleano que me indicaba si el elemento estaba en el array y otro contador n, que me ayudaba a rellenar los indices del array nuevo, asi solo lo organize y devolvi el de la posicion nuevo.length-3.
 # AddStrings
 Este fue facil, solo converti los 2 strings a entero con elmetodo estatico parseInt, despues lo sume y el resultado lo pase a string, luego lo devolví.
+# RunningSumOf1dArray
+Este igual no fue muy complicado, solo cree un nuevo array de la misma longitud que el recibido, luego lo recorri mientras lo rellené, en el caso de que i=0, en ese indice lo igualé a el array recibido en ese mismo indice, para los demas, solo tuve que rellenarlo con la suma de la posición anterior en el array y el valor en el indice del array original.
